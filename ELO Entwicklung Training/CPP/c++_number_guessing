@@ -1,0 +1,22 @@
+
+
+#include <iostream>
+#include <stdio.h>
+#include <stdlib.h>
+#include <time.h>
+using namespace std;
+
+int main()
+{
+  
+ cout << "You have to guess a number between 1 and 100. " << endl;
+ 
+ 
+ 
+ 
+ 
+ return 0;
+}
+
+srand(time(NULL));
+randomInt = rand()%100 + 1;

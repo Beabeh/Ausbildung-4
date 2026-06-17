@@ -1,0 +1,52 @@
+
+
+//using function eloExpandribbon to add a new button. the function needs to have the info about which tab & ribbon to create a button on.
+function eloExpandRibbon() {
+    // register button
+    var intrayButton= ribbon.addButton("intray", "archiving", "INTRAYBUTTON");
+
+
+
+    //This function from workspace specifies that the button can onlv be clicked if user has selected only one document.
+    workspace.setScriptButtonEnabled(intrayButton.fctNr - 9000, true, false,
+        false, false, false, false);
+        
+
+
+
+        //This function can be used to execute the logic when the button is clicked.
+        intrayButton.setCallback(function () {
+            var intrayDocument, sord, contract, contractMaskId, okClicked, custName,
+            contractNo;
+            }, this);
+
+
+            //@include lib_academy.training.Utils.js
+
+function eloExpandRibbon() {
+
+    var intrayButton = ribbon.addButton("intray", "archiving", "INTRAY_BUTTON");
+  
+    intrayButton.title = academy.training.Utils.translateWithIx("academy.jc.intrayButton.btnTitle", workspace.getLanguage());
+    intrayButton.tooltip = academy.training.Utils.translateWithIx("academy.jc.intrayButton.btnTooltip", workspace.getLanguage());
+    intrayButton.iconName = "IntrayButton";
+  
+    intrayButton.setCallback(function () {    
+      var intrayDocument, sord, contract, contractMaskId, okClicked, contractNo;
+      //1) Get First Selected
+      
+      //2) Change Mask
+      
+      //3) Open IndexDialog
+     
+        //4) Save Changes     
+  
+        //5) Call eloas to prepare base folder
+       
+              //6) Insert into archive
+    }, this);
+  
+    workspace.setScriptButtonEnabled(intrayButton.fctNr - 9000, true, false, false, false, false, false);
+  }
+  
+            
